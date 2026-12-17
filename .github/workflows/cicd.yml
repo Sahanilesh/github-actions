@@ -10,22 +10,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-      run: echo "Checking out code..."
+        run: echo "Checking out code..."
 
   build:
     runs-on: ubuntu-latest
     steps:
       - name: Build code
-      run: echo "Building code..."
+        run: echo "Building code..."
 
   test:
     runs-on: ubuntu-latest
     steps:
       - name: Run tests
-      run: echo "Running tests..."
+        run: echo "Running tests..."
 
   deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Deploy code
-      run: echo "Deploying code..."
+        run: echo "Deploying code..."
