@@ -1,4 +1,4 @@
-# Wokflows
+# Workflows
 # workflow shoude have name 
 
 #Jobs
@@ -9,3 +9,19 @@
 
 #Actions
 # Actions should be inside step
+
+
+name: Hello
+
+# on tells when the workflow should run
+on:
+  workflow_dispatch: 
+
+# Jobs tells what the workflow should do , there ca be one or more jobs
+# jobs is an object so need indentation
+jobs: 
+  say-hello: 
+    run-on: ubuntu-latest
+    steps:
+      - name: say hello to everyone
+      run: echo "hello Nilesh"
