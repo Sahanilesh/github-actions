@@ -1,0 +1,11 @@
+# Wokflows
+# workflow shoude have name 
+
+#Jobs
+#Job should be inside workflow
+
+#Steps
+# Steps should be inside job
+
+#Actions
+# Actions should be inside step
