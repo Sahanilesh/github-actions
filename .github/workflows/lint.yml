@@ -1,0 +1,17 @@
+# Goal : Whenerver some one changes the python code , the linter will check if the syntax, formate, inindendtation is correct or not
+name: Auto Linter
+
+on: 
+  push: 
+    paths: "*.py"
+
+  jobs:
+    code: 
+      runs-on: ubuntu-latest
+      #this step will auto clone the code of thr current branch into runnner
+      steps:
+        - name: Checkout/Clone the code
+          uses: actions/checkout@v7
+          # it will install linter package
+        - name: Install linter
+         run: pip install ruff
