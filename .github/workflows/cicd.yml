@@ -13,18 +13,21 @@ jobs:
         run: echo "Checking out code..."
 
   build:
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: Build code
         run: echo "Building code..."
 
   test:
+    needs: [build]
     runs-on: ubuntu-latest
     steps:
       - name: Run tests
         run: echo "Running tests..."
 
   deploy:
+    needs: [build, test]
     runs-on: ubuntu-latest
     steps:
       - name: Deploy code
