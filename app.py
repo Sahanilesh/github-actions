@@ -16,4 +16,3 @@ def health():
 @app.route('/status')
 def status():
     return {'status': 'ok'}
-if error: 
